@@ -2,8 +2,6 @@
 
 **Social Services Officer, Department of Social Services (DSS), Bangladesh** — I build digital public services, publish open data on Bangladesh, and teach AI in plain Bangla.
 
-সমাজসেবা অধিদফতরে সমাজসেবা অফিসার — সরকারি সেবা ডিজিটাল করি, বাংলাদেশের ওপেন ডেটা প্রকাশ করি, আর সহজ বাংলায় এআই শেখাই।
-
 🌐 **Portfolio:** [sohozai.github.io](https://sohozai.github.io) &nbsp;·&nbsp; 📊 **Kaggle:** [monirhossaindss](https://www.kaggle.com/monirhossaindss) &nbsp;·&nbsp; 📍 Dhaka, Bangladesh
 
 ---
