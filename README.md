@@ -21,7 +21,6 @@
 | **Online admission** | Online admission for government children's homes and elderly homes | [Website](https://admission.onedss.services) |
 | **Auto V-Lookup** | Offline tool that compares two or more Excel/CSV lists | [Download](https://github.com/SohozAI/auto-vlookup/releases/latest) · [Code](https://github.com/SohozAI/auto-vlookup) |
 | **Bangladesh Gazette index** | Scrapers and CSV index of weekly and extraordinary gazettes | [Code](https://github.com/SohozAI/gazzette) |
-| **Public Servant AI Toolkit** | AI prompts, tutorials and workflows for office tasks | [Code](https://github.com/SohozAI/PublicServant-AI-Toolkit) |
 | **GovDecision Toolkit** | Data-analytics and decision models for public servants | [Code](https://github.com/SohozAI/GovDecision-Toolkit) |
 
 ### Open data on Kaggle
